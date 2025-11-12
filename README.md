@@ -22,6 +22,8 @@ This project uses Python’s `random` module and conditional logic to simulate t
 ---
 
 ## 📁 Project Structure
+
+```
 Rock Paper Scissors/
 │
 ├── askii.py # Contains ASCII art for rock, paper, and scissors
